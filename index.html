@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Clone</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <!-- TOP NAVBAR -->
+    <div class="navbar1">
+        <div class="nav-logo">
+            <div class="logo-box yellow">
+                <img src="https://rukminim2.flixcart.com/fk-p-flap/52/44/image/d2ecfddf891a3922.png?q=60">
+                <img src="https://rukminim2.flixcart.com/fk-p-flap/92/36/image/31f7e3af490c225f.png?q=60">
+            </div>
+
+            <div class="logo-box gray">
+                <img src="https://rukminim1.flixcart.com/fk-p-flap/58/44/image/7ab4040af860941d.png?q=60">
+                <img src="https://rukminim1.flixcart.com/fk-p-flap/72/36/image/5a9ff48eef96b876.png?q=60">
+            </div>
+        </div>
+
+        <div class="nav-location">
+            <i class="fa-solid fa-location-dot loc-icon"></i>
+            <div class="loc-text">
+                <p class="loc-text1">Location not set</p>
+                <p class="loc-text2">Select delivery location ></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECOND NAVBAR -->
+    <div class="navbar2">
+        <div class="nav-search">
+            <button class="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <input  type="text"  placeholder="Search for products, brands and more">
+        </div>
+
+        <div class="nav-links">
+            <a href="#"><i class="fa-regular fa-user"></i> Login</a>
+            <a href="#"><i class="fa-solid fa-chevron-down"></i> More</a>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i> Cart</a>
+        </div>
+    </div>
+
+
+   <div class="category-bar">
+    <a href="#" class="category-item">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <p>Mobiles</p>
+    </a>
+
+    <a href="#" class="category-item">
+        <i class="fa-solid fa-shirt"></i>
+        <p>Fashion</p>
+    </a>
+
+    <a href="#" class="category-item">
+        <i class="fa-solid fa-tv"></i>
+        <p>Electronics</p>
+    </a>
+
+    <a href="#" class="category-item">
+        <i class="fa-solid fa-couch"></i>
+        <p>Home</p>
+    </a>
+
+
+    <a href="#" class="category-item">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <p>Grocery</p>
+    </a>
+
+</div>
+</header>
+<main>
+    <div class="hero-section">
+        <button class="hero-btn left" onclick="prevSlide()">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="hero-slider">
+            <img src="https://rukminim1.flixcart.com/fk-p-flap/2000/980/image/44dcfd04ab80eb39.jpg?q=60" class="slide active">
+            <img src="https://rukminim1.flixcart.com/fk-p-flap/2000/980/image/1e5262abae3d6adb.png?q=60" class="slide">
+            <img src="https://rukminim1.flixcart.com/fk-p-flap/2000/980/image/abbc7457c0d21c9b.png?q=60" class="slide">
+        </div>
+
+        <button class="hero-btn right" onclick="nextSlide()">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+    </div>
+    <!-- ITEMS SECTION -->
+    <div class="items-section">
+        <h2 class="section-title">Top Deals</h2>  
+        <div class="items-container">
+
+            <div class="item-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTdTsSWF4omgiCobiuDhlmybPiNyCsBq8llA&s">
+                <p>Mobiles</p>
+            </div>
+
+            <div class="item-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoYthLdXjB3KD94CBn-xKcKu05ZmBCvTpTyg&s">
+                <p>Shoes</p>
+            </div>
+
+            <div class="item-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToBpCldDAJUrwq8H7qFPim0BKZK4unfR4PnA&s">
+                <p>Laptops</p>
+            </div>
+
+            <div class="item-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLCKVW5NgPbSn6kyu_tM0913oiUn5KkMfKeg&s">
+                <p>Headphones</p>
+            </div>
+
+            <div class="item-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5HlTk-gX-31WFv83MOG-RuzHRNplO84FQNg&s">
+                <p>Fashion</p>
+            </div>
+
+            <div class="item-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk2GAEv2BeZxDOAVaJZ2KF-YKarCTdaaZAyw&s">
+                <p> Smart TV</p>
+            </div>
+
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-top">
+        <div class="list1">
+            <h4>ABOUT</h4>
+            <ul class="list">
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">flipkart Stories</a></li>
+                <li><a href="#">Press</a></li>
+                <li><a href="#">Corporate Information</a></li>
+            </ul>
+        </div>
+        <div class="list2">
+            <h4>GROUP COMPANIES</h4>
+            <ul class="list">
+                <li><a href="#">Myntra</a></li>
+                <li><a href="#">Cleartrip</a></li>
+                <li><a href="#">Shopy</a></li>
+            </ul>
+        </div>
+    
+        <div class="list3">
+            <h4>HELP</h4>
+            <ul class="list">
+                <li><a href="#">Payments</a></li>
+                <li><a href="#">Shipping</a></li>
+                <li><a href="#">Cancellation & Returns</a></li>
+                <li><a href="#">FAQ</a></li>
+            </ul>
+        </div>
+        <div class="list4">
+            <h4>CONSUMER POLICIES</h4>
+            <ul class="list">
+                <li><a href="#">Cancellation & Returns</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Security</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Sitemap</a></li>
+                <li><a href="#"> Grievances Redressal</a></li>
+                <li><a href="#">EPR Compliance</a></li>
+                <li><a href="#">FSSAI Food Safty Connect App</a></li>
+            </ul>
+        </div>
+        <div class="list5">
+            <h4>MAIL US:</h4>
+            <ul class="list">
+                <li>Flipkart Internet Private Limited,</li>
+                <li> Buildings Alyssa, Begonia & </li>
+                <li> Clove Embassy Tech Village,</li>
+                <li> Outer Ring Road, Devarabeesanahalli Village,</li>
+                <li> Bengaluru, 560103,</li>
+                <li> Karnataka, India</li>
+            </ul>
+            <div class="social-icons">
+                <p>Social:</p>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+        </div>
+        <div class="list6">
+            <h4>Registered Office Address:</h4>
+            <ul class="list">
+                <li>Flipkart Internet Private Limited,</li>
+                <li> Buildings Alyssa, Begonia & </li>
+                <li> Clove Embassy Tech Village,</li>
+                <li> Outer Ring Road, Devarabeesanahalli Village,</li>
+                <li> Bengaluru, 560103,</li>
+                <li> Karnataka, India</li>
+                <li> CIN : U51109KA2012PTC066107 </li>
+                <p class="para"> Telephone: </p>
+                <div>
+                    <a href="tel:0000000000">91-4561470670</a> /
+                    <a href="tel:1234567890">91-6741580340</a>
+                </div>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Flipkart Clone. All Rights Reserved.</p>
+
+        <div class="bottom-links">
+            <a href="#">Sitemap</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Security</a>
+        </div>
+    </div>
+</footer>
+<script src="index.js"></script>
+</body>
+</html>
